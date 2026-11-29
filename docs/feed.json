@@ -1,5 +1,12 @@
 [
   {
+    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
+    "updateDate": "2026-11-29T08:18:58.0Z",
+    "titleText": "Watch Newsround",
+    "mainText": "From BBC Newsround: Watch Newsround. Nina has your Sunday Newsround. As Advent begins you tell us about your calendar treats, we visit a big weather HQ to see what forecasters do, and some dancing robots show off their smooth moves.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "94ffcbe2-9105-5c36-b7d5-c55fa78f201a",
     "updateDate": "2026-11-28T11:04:19.0Z",
     "titleText": "How often do you read just for fun",
@@ -26,12 +33,5 @@
     "titleText": "Earthshot Prize Announces 2026 Winners",
     "mainText": "From News for Kids: Earthshot Prize Announces 2026 Winners. England's Prince William and Princess Catherine recently visited Mumbai, India to announce the winners of the sixth Earthshot Prize. The prize is a special award that gives money and support to people who are finding new ways to protect our planet. Five winners each received £1 million (about $1.3 million) to help their projects grow.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/11/26/earthshot-prize-announces-2026-winners/"
-  },
-  {
-    "uid": "dd76e95c-a2a0-52c4-86f4-a6cba0ae6d0d",
-    "updateDate": "2026-11-25T06:30:28.0Z",
-    "titleText": "Voyager 1 Spacecraft is One “Light Day” From Earth",
-    "mainText": "From News for Kids: Voyager 1 Spacecraft is One “Light Day” From Earth. Last Wednesday, the space probe Voyager 1 reached a milestone that sounds like something out of a science fiction movie. It became the first human-made object to reach a distance of one \"light-day\" from Earth. Voyager 1 is now so far away that it takes light a full day to travel from Earth to the spacecraft.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/11/25/voyager-1-spacecraft-is-one-light-day-from-earth/"
   }
 ]
