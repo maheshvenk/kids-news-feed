@@ -1,5 +1,19 @@
 [
   {
+    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
+    "updateDate": "2026-12-01T11:16:16.0Z",
+    "titleText": "Watch Newsround - signed and subtitled",
+    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "b47a2f55-c72c-528d-96be-c4f535952c0e",
+    "updateDate": "2026-12-01T09:36:25.0Z",
+    "titleText": "Warnings for heavy rain and possible flooding in parts of UK",
+    "mainText": "From BBC Newsround: Warnings for heavy rain and possible flooding in parts of UK. Parts of the UK will see heavy rain with a risk of flooding in the first half of this week.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cx4gn7nqq97eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "f9c5e0be-c931-51e3-bc16-aa5af24ab9f0",
     "updateDate": "2026-11-30T22:32:43.0Z",
     "titleText": "Drones Collect ‘Whale Snot’ to Study Humpbacks",
@@ -19,19 +33,5 @@
     "titleText": "Jordie Barrett named World Rugby Player of the Year",
     "mainText": "From Kiwi Kids News: Jordie Barrett named World Rugby Player of the Year. All Black Jordie Barrett has been named World Rugby’s Men’s Player of the Year for 2026, becoming only the seventh All Black to win the prestigious award. Barrett was given the honour after a standout year, which included captaining the All Blacks to victory over England at Twickenham on 29 November.",
     "redirectionUrl": "https://www.kiwikidsnews.co.nz/jordie-barrett-named-world-rugby-player-of-the-year/"
-  },
-  {
-    "uid": "93fa3bb4-b674-5cdc-87ec-ceec75b16fd0",
-    "updateDate": "2026-11-30T14:08:03.0Z",
-    "titleText": "Government plans big changes to GCSEs for pupils in England",
-    "mainText": "From BBC Newsround: Government plans big changes to GCSEs for pupils in England. Pupils in England could study new GCSEs in AI, healthcare and practical skills under plans for a major shake-up of the school curriculum.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/ckz6qn9pn9pdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
-    "updateDate": "2026-11-30T11:25:59.0Z",
-    "titleText": "Watch Newsround - signed and subtitled",
-    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
   }
 ]
