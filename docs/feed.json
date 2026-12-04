@@ -1,24 +1,31 @@
 [
   {
-    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
-    "updateDate": "2026-12-03T11:10:01.0Z",
-    "titleText": "Watch Newsround - signed and subtitled",
-    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
+    "uid": "24c626cd-4d76-54de-ac5e-a50c2679a7ee",
+    "updateDate": "2026-12-04T06:38:09.0Z",
+    "titleText": "Strange News: The weirdest stories of the week",
+    "mainText": "From BBC Newsround: Strange News: The weirdest stories of the week. We bring you the most odd and unusual stories from the last seven days. There are people dressed as Santa descending down the Eiffel Tower, a marvellous marching band and a suitcase in space in this week's Strange News.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/czdd1p9ejxno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "uid": "f00ccb97-56aa-5ca3-ad6d-e7d8b697fdb9",
-    "updateDate": "2026-12-02T18:56:28.0Z",
-    "titleText": "Tongariro Alpine Crossing lands on new Monopoly board",
-    "mainText": "From Kiwi Kids News: Tongariro Alpine Crossing lands on new Monopoly board. The Tongariro Alpine Crossing has earned a spot on the brand-new Monopoly New Zealand Edition board game. It’s the first time the New Zealand version of the game has been updated in more than 20 years. The new board features 22 famous places, including Lake Taupō, Fox Glacier, Ninety Mile Beach and Aoraki Mount Cook.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/tongariro-alpine-crossing-lands-on-new-monopoly-board/"
+    "uid": "13aacd64-ac52-5f06-96ea-f42b9d2041ba",
+    "updateDate": "2026-12-03T17:51:03.0Z",
+    "titleText": "Boardwalk Reopens Access To Ancient Kauri Forest",
+    "mainText": "From Kiwi Kids News: Boardwalk Reopens Access To Ancient Kauri Forest. A brand-new $8 million boardwalk called Rākau Rangatira has reopened in Waipoua Forest, giving visitors a fresh way to explore some of New Zealand’s most famous kauri trees. The opening, on the Kauri Coast in Te Tai Tokerau Northland, was marked with a dawn karakia, a Māori blessing.",
+    "redirectionUrl": "https://www.kiwikidsnews.co.nz/boardwalk-reopens-access-to-ancient-kauri-forest/"
   },
   {
-    "uid": "e300df25-87b9-507e-94e6-2253d6404355",
-    "updateDate": "2026-12-02T18:55:44.0Z",
-    "titleText": "Spacecraft reaches mercury after software glitch",
-    "mainText": "From Kiwi Kids News: Spacecraft reaches mercury after software glitch. A spacecraft on an eight-year journey through space has finally arrived at the planet Mercury, despite a software glitch that threw its arrival plans off track. BepiColombo, a joint mission between the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA), launched back in October 2018.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/spacecraft-reaches-mercury-after-software-glitch/"
+    "uid": "1a5347e1-bba5-5aef-b405-c6189b511e08",
+    "updateDate": "2026-12-03T17:50:13.0Z",
+    "titleText": "Football Fees Scrapped For 92,000 Young Players",
+    "mainText": "From Kiwi Kids News: Football Fees Scrapped For 92,000 Young Players. Thousands of young footballers across New Zealand will soon save money, after New Zealand Football announced it is scrapping its affiliation fees for junior and youth players from the 2027 season.",
+    "redirectionUrl": "https://www.kiwikidsnews.co.nz/football-fees-scrapped-for-92000-young-players/"
+  },
+  {
+    "uid": "1076f1ff-b5e2-57d6-8ed8-f02cd9d846dc",
+    "updateDate": "2026-12-03T06:30:10.0Z",
+    "titleText": "World’s Largest Wildlife Crossing Bridge Opens",
+    "mainText": "From News for Kids: World’s Largest Wildlife Crossing Bridge Opens. In Agoura Hills, California, a massive new bridge opened yesterday to help wild animals cross a busy highway safely. The Wallis Annenberg Wildlife Crossing stretches across 10 lanes of traffic, and connects different areas of protected natural land. It's now the largest wildlife crossing in the world.",
+    "redirectionUrl": "https://newsforkids.net/articles/2026/12/03/worlds-largest-wildlife-crossing-bridge-opens/"
   },
   {
     "uid": "c38e2b0d-ca12-50e7-9261-7c5f553254c3",
@@ -26,12 +33,5 @@
     "titleText": "Sending An Unblockable Message With Gravity",
     "mainText": "From News for Kids: Sending An Unblockable Message With Gravity. Scientists in Australia have discovered a surprising way to send messages: by using gravity. In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/02/sending-an-unblockable-message-with-gravity/"
-  },
-  {
-    "uid": "af47d8f7-902a-5d32-a2da-77a8f2f4da05",
-    "updateDate": "2026-12-01T06:30:43.0Z",
-    "titleText": "Strong El Niño Weather Pattern Has Global Effects",
-    "mainText": "From News for Kids: Strong El Niño Weather Pattern Has Global Effects. Flooding in South America, high tides in California, terrible wildfires in Indonesia, cold temperatures and heavy snow in Europe. All of these unusual events are being driven by an extremely strong \"El Niño\" weather pattern. Scientists expect the pattern to continue until early next year.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/01/strong-el-nino-weather-pattern-has-global-effects/"
   }
 ]
