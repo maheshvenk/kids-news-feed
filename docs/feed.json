@@ -1,9 +1,16 @@
 [
   {
+    "uid": "5cfdab6a-88ae-5a0e-8e5c-54712a97f5cc",
+    "updateDate": "2026-12-06T10:49:13.0Z",
+    "titleText": "Lionesses qualify for World Cup 2027",
+    "mainText": "From BBC Newsround: Lionesses qualify for World Cup 2027. England will be in Brazil for next year's Women's World Cup, but will Wales and Scotland join them?",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c6ly7zlq78dro?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
-    "updateDate": "2026-12-05T08:20:08.0Z",
+    "updateDate": "2026-12-06T08:13:53.0Z",
     "titleText": "Watch Newsround",
-    "mainText": "From BBC Newsround: Watch Newsround. Nina has your Saturday Newsround with a round up of the week's top stories in In The Know, we meet the kids who designed the Christmas lights in their town and some animals feeling festive at the zoo.",
+    "mainText": "From BBC Newsround: Watch Newsround. Nina has your Sunday Newsround. We have an update on the Women's World Cup qualifiers, all about the Geminid meteor shower and this week's Strange News.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -26,12 +33,5 @@
     "titleText": "World’s Largest Wildlife Crossing Bridge Opens",
     "mainText": "From News for Kids: World’s Largest Wildlife Crossing Bridge Opens. In Agoura Hills, California, a massive new bridge opened yesterday to help wild animals cross a busy highway safely. The Wallis Annenberg Wildlife Crossing stretches across 10 lanes of traffic, and connects different areas of protected natural land. It's now the largest wildlife crossing in the world.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/03/worlds-largest-wildlife-crossing-bridge-opens/"
-  },
-  {
-    "uid": "c38e2b0d-ca12-50e7-9261-7c5f553254c3",
-    "updateDate": "2026-12-02T06:30:23.0Z",
-    "titleText": "Sending An Unblockable Message With Gravity",
-    "mainText": "From News for Kids: Sending An Unblockable Message With Gravity. Scientists in Australia have discovered a surprising way to send messages: by using gravity. In a recent experiment, researchers proved they could move information through a solid brick wall without using any wires or radio waves.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/02/sending-an-unblockable-message-with-gravity/"
   }
 ]
