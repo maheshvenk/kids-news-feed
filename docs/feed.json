@@ -1,5 +1,19 @@
 [
   {
+    "uid": "30c96134-1d0f-5cf6-a308-20e29aceb27e",
+    "updateDate": "2026-12-07T12:59:01.0Z",
+    "titleText": "Who will win BBC Sports Personality of the Year 2026",
+    "mainText": "From BBC Newsround: Who will win BBC Sports Personality of the Year 2026. From record-breaking achievements to trophy-lifting moments, six sporting stars have been shortlisted for the BBC Sports Personality of the Year 2026 award. Find out who is in the running and why they've been nominated here.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cj62p4065477o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
+    "updateDate": "2026-12-07T11:04:09.0Z",
+    "titleText": "Watch Newsround - signed and subtitled",
+    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "723f6d6e-ed63-5639-96c4-0cb08d06e844",
     "updateDate": "2026-12-06T17:41:18.0Z",
     "titleText": "One of the Year’s Best Meteor Showers Begins",
@@ -14,24 +28,10 @@
     "redirectionUrl": "https://www.kiwikidsnews.co.nz/football-ferns-beat-philippines-3-0-again-in-wellington/"
   },
   {
-    "uid": "5cfdab6a-88ae-5a0e-8e5c-54712a97f5cc",
-    "updateDate": "2026-12-06T10:49:13.0Z",
-    "titleText": "Lionesses qualify for World Cup 2027",
-    "mainText": "From BBC Newsround: Lionesses qualify for World Cup 2027. England will be in Brazil for next year's Women's World Cup, but will Wales and Scotland join them?",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c6ly7zlq78dro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
-    "updateDate": "2026-12-06T08:13:53.0Z",
-    "titleText": "Watch Newsround",
-    "mainText": "From BBC Newsround: Watch Newsround. Nina has your Sunday Newsround. We have an update on the Women's World Cup qualifiers, all about the Geminid meteor shower and this week's Strange News.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "1076f1ff-b5e2-57d6-8ed8-f02cd9d846dc",
-    "updateDate": "2026-12-03T06:30:10.0Z",
-    "titleText": "World’s Largest Wildlife Crossing Bridge Opens",
-    "mainText": "From News for Kids: World’s Largest Wildlife Crossing Bridge Opens. In Agoura Hills, California, a massive new bridge opened yesterday to help wild animals cross a busy highway safely. The Wallis Annenberg Wildlife Crossing stretches across 10 lanes of traffic, and connects different areas of protected natural land. It's now the largest wildlife crossing in the world.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/03/worlds-largest-wildlife-crossing-bridge-opens/"
+    "uid": "7018103f-8d9d-513c-b811-6146dbb5b69b",
+    "updateDate": "2026-12-06T17:39:14.0Z",
+    "titleText": "Free wi-fi coming to Air New Zealand flights",
+    "mainText": "From Kiwi Kids News: Free wi-fi coming to Air New Zealand flights. Air New Zealand passengers will be able to use free wi-fi on the airline’s jet flights from early 2027. The internet connection will come from Starlink, which uses satellites in space to send internet signals down to Earth. Domestic flights – flights within New Zealand – will get it first.",
+    "redirectionUrl": "https://www.kiwikidsnews.co.nz/free-wi-fi-coming-to-air-new-zealand-flights-2/"
   }
 ]
