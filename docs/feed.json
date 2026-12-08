@@ -1,5 +1,26 @@
 [
   {
+    "uid": "2b6b12eb-2621-5a13-906f-55f5b9e73e07",
+    "updateDate": "2026-12-08T14:41:07.0Z",
+    "titleText": "UK social media ban: Children ask questions at Downing Street",
+    "mainText": "From BBC Newsround: UK social media ban: Children ask questions at Downing Street. Newsround had exclusive access to Downing Street where children questioned online minister Ian Murray.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/c8x2r19g32gpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "b45bfad9-1842-5cda-9c63-e9409944a816",
+    "updateDate": "2026-12-08T11:46:40.0Z",
+    "titleText": "'My parents took away my social media: It has upsides and downsides'",
+    "mainText": "From BBC Newsround: 'My parents took away my social media: It has upsides and downsides'. We hear the thoughts of some of the kids who got to quiz the government minister in charge of the social media ban, about whether or not they think it's a good idea.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cq20x275r6y3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "367c048a-b098-51a9-a7e2-267b84df2db6",
+    "updateDate": "2026-12-08T06:30:40.0Z",
+    "titleText": "Gaza Suffers Despite Year-Old Ceasefire",
+    "mainText": "From News for Kids: Gaza Suffers Despite Year-Old Ceasefire. Life for people living in Gaza was already incredibly difficult. Millions of people are living in tents. Hundreds of thousands have no shelter at all. Now, heavy rains and winter weather are making a bad situation worse. And Israel is making it hard for the area to get the emergency supplies that it badly needs.",
+    "redirectionUrl": "https://newsforkids.net/articles/2026/12/08/gaza-suffers-despite-year-old-ceasefire/"
+  },
+  {
     "uid": "39add259-5c3b-5738-a9f2-431f396825fb",
     "updateDate": "2026-12-07T18:05:19.0Z",
     "titleText": "King Charles Joins Call for Safer AI Rules",
@@ -12,26 +33,5 @@
     "titleText": "US and China Race to Get Back to the Moon",
     "mainText": "From Kiwi Kids News: US and China Race to Get Back to the Moon. The United States and China are both racing to send astronauts back to the Moon, and experts say the competition has reached a critical stage. China plans to test a new rocket called the Long March 10A early next year, launching a crew capsule called Mengzhou into orbit around Earth.",
     "redirectionUrl": "https://www.kiwikidsnews.co.nz/us-and-china-race-to-get-back-to-the-moon/"
-  },
-  {
-    "uid": "6aa48e7c-fe78-53b2-8129-379e39ea4bf5",
-    "updateDate": "2026-12-07T18:02:19.0Z",
-    "titleText": "Skydiver Gets Stuck in Tree After Missing Landing",
-    "mainText": "From Kiwi Kids News: Skydiver Gets Stuck in Tree After Missing Landing. A skydiver had quite the surprise ending to her jump in England after missing her landing spot and getting stuck high up in a tree. The woman, known only as Cathy, was skydiving near Scunthorpe in the Humberside area when she drifted off course and landed in the tree’s branches instead of on the ground.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/skydiver-gets-stuck-in-tree-after-missing-landing/"
-  },
-  {
-    "uid": "30c96134-1d0f-5cf6-a308-20e29aceb27e",
-    "updateDate": "2026-12-07T12:59:01.0Z",
-    "titleText": "Who will win BBC Sports Personality of the Year 2026",
-    "mainText": "From BBC Newsround: Who will win BBC Sports Personality of the Year 2026. From record-breaking achievements to trophy-lifting moments, six sporting stars have been shortlisted for the BBC Sports Personality of the Year 2026 award. Find out who is in the running and why they've been nominated here.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cj62p4065477o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
-    "updateDate": "2026-12-07T11:04:09.0Z",
-    "titleText": "Watch Newsround - signed and subtitled",
-    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
   }
 ]
