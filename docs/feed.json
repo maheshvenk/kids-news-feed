@@ -1,5 +1,26 @@
 [
   {
+    "uid": "39add259-5c3b-5738-a9f2-431f396825fb",
+    "updateDate": "2026-12-07T18:05:19.0Z",
+    "titleText": "King Charles Joins Call for Safer AI Rules",
+    "mainText": "From Kiwi Kids News: King Charles Joins Call for Safer AI Rules. King Charles III has helped bring together some of the world’s biggest technology companies to agree on new rules for keeping artificial intelligence, or AI, safe. AI is computer technology that can learn and carry out tasks, like answering questions or recognising pictures.",
+    "redirectionUrl": "https://www.kiwikidsnews.co.nz/king-charles-joins-call-for-safer-ai-rules/"
+  },
+  {
+    "uid": "9d528651-cfea-5678-8031-a5db2cd09f39",
+    "updateDate": "2026-12-07T18:03:52.0Z",
+    "titleText": "US and China Race to Get Back to the Moon",
+    "mainText": "From Kiwi Kids News: US and China Race to Get Back to the Moon. The United States and China are both racing to send astronauts back to the Moon, and experts say the competition has reached a critical stage. China plans to test a new rocket called the Long March 10A early next year, launching a crew capsule called Mengzhou into orbit around Earth.",
+    "redirectionUrl": "https://www.kiwikidsnews.co.nz/us-and-china-race-to-get-back-to-the-moon/"
+  },
+  {
+    "uid": "6aa48e7c-fe78-53b2-8129-379e39ea4bf5",
+    "updateDate": "2026-12-07T18:02:19.0Z",
+    "titleText": "Skydiver Gets Stuck in Tree After Missing Landing",
+    "mainText": "From Kiwi Kids News: Skydiver Gets Stuck in Tree After Missing Landing. A skydiver had quite the surprise ending to her jump in England after missing her landing spot and getting stuck high up in a tree. The woman, known only as Cathy, was skydiving near Scunthorpe in the Humberside area when she drifted off course and landed in the tree’s branches instead of on the ground.",
+    "redirectionUrl": "https://www.kiwikidsnews.co.nz/skydiver-gets-stuck-in-tree-after-missing-landing/"
+  },
+  {
     "uid": "30c96134-1d0f-5cf6-a308-20e29aceb27e",
     "updateDate": "2026-12-07T12:59:01.0Z",
     "titleText": "Who will win BBC Sports Personality of the Year 2026",
@@ -12,26 +33,5 @@
     "titleText": "Watch Newsround - signed and subtitled",
     "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "723f6d6e-ed63-5639-96c4-0cb08d06e844",
-    "updateDate": "2026-12-06T17:41:18.0Z",
-    "titleText": "One of the Year’s Best Meteor Showers Begins",
-    "mainText": "From Kiwi Kids News: One of the Year’s Best Meteor Showers Begins. Skywatchers around the world, including here in New Zealand, are being told to look up, with one of the best meteor showers of the year now underway. The Geminid meteor shower is visible from 4 to 20 December, with the best night expected to be 13-14 December.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/one-of-the-years-best-meteor-showers-begins/"
-  },
-  {
-    "uid": "df2a5d5c-692a-5796-92a2-78e5cf1d4205",
-    "updateDate": "2026-12-06T17:40:26.0Z",
-    "titleText": "Football Ferns Beat Philippines 3-0 Again in Wellington",
-    "mainText": "From Kiwi Kids News: Football Ferns Beat Philippines 3-0 Again in Wellington. The Football Ferns have ended their international year on a high, beating the Philippines 3-0 for the second time in just five days. The match was played at Porirua Park in Wellington on Friday 4 December 2026, in windy, cool conditions.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/football-ferns-beat-philippines-3-0-again-in-wellington/"
-  },
-  {
-    "uid": "7018103f-8d9d-513c-b811-6146dbb5b69b",
-    "updateDate": "2026-12-06T17:39:14.0Z",
-    "titleText": "Free wi-fi coming to Air New Zealand flights",
-    "mainText": "From Kiwi Kids News: Free wi-fi coming to Air New Zealand flights. Air New Zealand passengers will be able to use free wi-fi on the airline’s jet flights from early 2027. The internet connection will come from Starlink, which uses satellites in space to send internet signals down to Earth. Domestic flights – flights within New Zealand – will get it first.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/free-wi-fi-coming-to-air-new-zealand-flights-2/"
   }
 ]
