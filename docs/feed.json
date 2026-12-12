@@ -1,10 +1,17 @@
 [
   {
-    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
-    "updateDate": "2026-12-11T09:13:44.0Z",
-    "titleText": "Watch Newsround",
-    "mainText": "From BBC Newsround: Watch Newsround. De-Graft has your Friday Newsround. We speak to the stars playing Neville Longbottom and Draco Malfoy in HBO's new Harry Potter series, we bring you the wildest and wackiest stories of the week in Strange and meet the robot finding friends in New York.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
+    "uid": "29309560-b845-55df-923f-42135636d8e0",
+    "updateDate": "2026-12-11T15:49:29.0Z",
+    "titleText": "Christmas Crafts with De-Graft",
+    "mainText": "From BBC Newsround: Christmas Crafts with De-Graft. Christmas is here and that means some decorations are called for But why go and buy something when you can make something? De-Graft is here to walk you through making some tree decorations.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cjg46wxvnxkzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
+    "updateDate": "2026-12-11T12:04:57.0Z",
+    "titleText": "Watch Newsround - signed and subtitled",
+    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
   },
   {
     "uid": "17a992c2-5a09-555b-aaa2-b7b3b96198a5",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/09/young-people-use-radio-shows-to-help-fight-ebola/"
   },
   {
-    "uid": "39add259-5c3b-5738-a9f2-431f396825fb",
-    "updateDate": "2026-12-07T18:05:19.0Z",
-    "titleText": "King Charles Joins Call for Safer AI Rules",
-    "mainText": "From Kiwi Kids News: King Charles Joins Call for Safer AI Rules. King Charles III has helped bring together some of the world’s biggest technology companies to agree on new rules for keeping artificial intelligence, or AI, safe. AI is computer technology that can learn and carry out tasks, like answering questions or recognising pictures.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/king-charles-joins-call-for-safer-ai-rules/"
-  },
-  {
-    "uid": "9d528651-cfea-5678-8031-a5db2cd09f39",
-    "updateDate": "2026-12-07T18:03:52.0Z",
-    "titleText": "US and China Race to Get Back to the Moon",
-    "mainText": "From Kiwi Kids News: US and China Race to Get Back to the Moon. The United States and China are both racing to send astronauts back to the Moon, and experts say the competition has reached a critical stage. China plans to test a new rocket called the Long March 10A early next year, launching a crew capsule called Mengzhou into orbit around Earth.",
-    "redirectionUrl": "https://www.kiwikidsnews.co.nz/us-and-china-race-to-get-back-to-the-moon/"
+    "uid": "367c048a-b098-51a9-a7e2-267b84df2db6",
+    "updateDate": "2026-12-08T06:30:40.0Z",
+    "titleText": "Gaza Suffers Despite Year-Old Ceasefire",
+    "mainText": "From News for Kids: Gaza Suffers Despite Year-Old Ceasefire. Life for people living in Gaza was already incredibly difficult. Millions of people are living in tents. Hundreds of thousands have no shelter at all. Now, heavy rains and winter weather are making a bad situation worse. And Israel is making it hard for the area to get the emergency supplies that it badly needs.",
+    "redirectionUrl": "https://newsforkids.net/articles/2026/12/08/gaza-suffers-despite-year-old-ceasefire/"
   }
 ]
