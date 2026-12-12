@@ -1,17 +1,24 @@
 [
   {
+    "uid": "48725f56-aebe-5b43-9618-a83ce2f3f5ee",
+    "updateDate": "2026-12-12T12:31:39.0Z",
+    "titleText": "Finders keepers for kids who found jewellery in woods",
+    "mainText": "From BBC Newsround: Finders keepers for kids who found jewellery in woods. A group of children who found gold jewellery worth more than £20,000 in a wood will be allowed to keep it.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cklyle9g2y6vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
+    "updateDate": "2026-12-12T08:15:45.0Z",
+    "titleText": "Watch Newsround",
+    "mainText": "From BBC Newsround: Watch Newsround. Shanequa has your Saturday Newsround. We head to a school to find out what you think of the social media ban due to come in next year. We wrap the week up with In The Know and have the cutest baby rhino to show you.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "29309560-b845-55df-923f-42135636d8e0",
     "updateDate": "2026-12-11T15:49:29.0Z",
     "titleText": "Christmas Crafts with De-Graft",
     "mainText": "From BBC Newsround: Christmas Crafts with De-Graft. Christmas is here and that means some decorations are called for But why go and buy something when you can make something? De-Graft is here to walk you through making some tree decorations.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cjg46wxvnxkzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
-    "updateDate": "2026-12-11T12:04:57.0Z",
-    "titleText": "Watch Newsround - signed and subtitled",
-    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
   },
   {
     "uid": "17a992c2-5a09-555b-aaa2-b7b3b96198a5",
@@ -26,12 +33,5 @@
     "titleText": "Young People Use Radio Shows to Help Fight Ebola",
     "mainText": "From News for Kids: Young People Use Radio Shows to Help Fight Ebola. In the city of Bunia, in the Democratic Republic of Congo, young people are using the radio to save lives. They are sharing important facts about the deadly virus, Ebola. By speaking on the air, these young presenters are teaching their neighbors how to stay healthy and stop the disease from spreading.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/09/young-people-use-radio-shows-to-help-fight-ebola/"
-  },
-  {
-    "uid": "367c048a-b098-51a9-a7e2-267b84df2db6",
-    "updateDate": "2026-12-08T06:30:40.0Z",
-    "titleText": "Gaza Suffers Despite Year-Old Ceasefire",
-    "mainText": "From News for Kids: Gaza Suffers Despite Year-Old Ceasefire. Life for people living in Gaza was already incredibly difficult. Millions of people are living in tents. Hundreds of thousands have no shelter at all. Now, heavy rains and winter weather are making a bad situation worse. And Israel is making it hard for the area to get the emergency supplies that it badly needs.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/08/gaza-suffers-despite-year-old-ceasefire/"
   }
 ]
