@@ -1,17 +1,17 @@
 [
   {
+    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
+    "updateDate": "2026-12-13T08:11:07.0Z",
+    "titleText": "Watch Newsround",
+    "mainText": "From BBC Newsround: Watch Newsround. Shanequa has your Sunday Newsround. We've got the latest news from Strictly Come Dancing, Emma-Louise heads to a school that has designed their own Christmas lights, and we bring you the weeks strangest news.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "48725f56-aebe-5b43-9618-a83ce2f3f5ee",
     "updateDate": "2026-12-12T12:31:39.0Z",
     "titleText": "Finders keepers for kids who found jewellery in woods",
     "mainText": "From BBC Newsround: Finders keepers for kids who found jewellery in woods. A group of children who found gold jewellery worth more than £20,000 in a wood will be allowed to keep it.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cklyle9g2y6vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
-    "updateDate": "2026-12-12T08:15:45.0Z",
-    "titleText": "Watch Newsround",
-    "mainText": "From BBC Newsround: Watch Newsround. Shanequa has your Saturday Newsround. We head to a school to find out what you think of the social media ban due to come in next year. We wrap the week up with In The Know and have the cutest baby rhino to show you.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
   },
   {
     "uid": "29309560-b845-55df-923f-42135636d8e0",
@@ -21,17 +21,17 @@
     "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cjg46wxvnxkzo?at_medium=RSS&at_campaign=rss"
   },
   {
+    "uid": "0eea1495-90e5-54ad-864f-08c61f435fc6",
+    "updateDate": "2026-12-11T15:16:09.0Z",
+    "titleText": "Will it be a white Christmas in 2026",
+    "mainText": "From BBC Newsround: Will it be a white Christmas in 2026. Snow has fallen somewhere in the UK on Christmas Day in 41 of the past 65 years. Will it happen again in 2026?",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/ckd61e9xy113o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "17a992c2-5a09-555b-aaa2-b7b3b96198a5",
     "updateDate": "2026-12-10T06:30:46.0Z",
     "titleText": "Using Seabirds To Track Hidden Boats",
     "mainText": "From News for Kids: Using Seabirds To Track Hidden Boats. Scientists are using seabirds as long-distance spies to help protect the ocean. These birds are helping scientists find \"hidden\" fishing boats - ships that aren't using standard tracking signals. This is important because these untracked boats may be fishing illegally in protected areas.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/10/using-seabirds-to-track-hidden-boats/"
-  },
-  {
-    "uid": "fda6ff21-33cc-52c8-b3b1-3fb55c6baaaf",
-    "updateDate": "2026-12-09T06:30:32.0Z",
-    "titleText": "Young People Use Radio Shows to Help Fight Ebola",
-    "mainText": "From News for Kids: Young People Use Radio Shows to Help Fight Ebola. In the city of Bunia, in the Democratic Republic of Congo, young people are using the radio to save lives. They are sharing important facts about the deadly virus, Ebola. By speaking on the air, these young presenters are teaching their neighbors how to stay healthy and stop the disease from spreading.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/09/young-people-use-radio-shows-to-help-fight-ebola/"
   }
 ]
