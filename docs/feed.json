@@ -1,5 +1,26 @@
 [
   {
+    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
+    "updateDate": "2026-12-15T08:21:33.0Z",
+    "titleText": "Watch Newsround",
+    "mainText": "From BBC Newsround: Watch Newsround. It's Tuesday and De-Graft is here with your BBC Newsround. We find out about Christmas in Bethlehem, look ahead to the best Xmas telly and see how a team brought the film 'Up' to life.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "014bb3ba-cf4e-5471-9807-1bc528dbfbb8",
+    "updateDate": "2026-12-15T08:15:15.0Z",
+    "titleText": "How is Christmas celebrated in Bethlehem",
+    "mainText": "From BBC Newsround: How is Christmas celebrated in Bethlehem. How do people celebrate Christmas in Bethlehem, the place where Christians believe Jesus was born? BBC reporter Yolande Knell takes us on a tour of the city to discover what the festive season is like there.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cm4gn1pej9xgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "f2255316-db4f-50b7-a2a1-c9920b038676",
+    "updateDate": "2026-12-14T14:31:55.0Z",
+    "titleText": "What's gone wrong at Manchester United",
+    "mainText": "From BBC Newsround: What's gone wrong at Manchester United. Manchester United are facing a relegation battle. With fans protesting and pressure mounting on players and owners, how did things get this bad?",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cmn0l7ypynp1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "9c640d00-6717-5738-be6a-62ce60abc1a6",
     "updateDate": "2026-12-14T14:15:13.0Z",
     "titleText": "Why is the weather so unusually mild this week",
@@ -12,26 +33,5 @@
     "titleText": "Watch Newsround - signed and subtitled",
     "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "e41e732f-c2d6-52d3-87ae-f8d7d6d6fce8",
-    "updateDate": "2026-12-14T11:03:17.0Z",
-    "titleText": "Rangers win Scottish League Cup",
-    "mainText": "From BBC Newsround: Rangers win Scottish League Cup. The win is Rangers' first trophy since 2023 and their 29th Scottish League Cup victory in total.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c3qj5kgek9dlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "a7c73765-397c-5559-a87b-cf34445d4996",
-    "updateDate": "2026-12-14T09:20:34.0Z",
-    "titleText": "Who has made it to the Strictly final",
-    "mainText": "From BBC Newsround: Who has made it to the Strictly final. After weeks of dancing, glittering costumes and exciting performances, three celebrity dancers and their professional partners have made it through to the final. But who has made it to the end? And who was eliminated in the semi-final?",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c6pw4lky0we7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
-    "updateDate": "2026-12-14T08:22:40.0Z",
-    "titleText": "Watch Newsround",
-    "mainText": "From BBC Newsround: Watch Newsround. De-Graft is here with your Monday Newsround. Shanequa has all the history behind our Christmas traditions, we find out who's in the Strictly final, and check out lots of your amazing Christmassy photos.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/news/watch_newsround?at_medium=RSS&at_campaign=rss"
   }
 ]
