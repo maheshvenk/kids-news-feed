@@ -1,5 +1,12 @@
 [
   {
+    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
+    "updateDate": "2026-12-15T12:07:03.0Z",
+    "titleText": "Watch Newsround - signed and subtitled",
+    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "e49ed175-40d4-546d-8228-3d12db58b84f",
     "updateDate": "2026-12-15T08:21:33.0Z",
     "titleText": "Watch Newsround",
@@ -14,24 +21,17 @@
     "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cm4gn1pej9xgo?at_medium=RSS&at_campaign=rss"
   },
   {
+    "uid": "a576f720-a512-5559-81b3-426c47047550",
+    "updateDate": "2026-12-15T06:30:03.0Z",
+    "titleText": "2026 Year in Review: Incredible Science Stories",
+    "mainText": "From News for Kids: 2026 Year in Review: Incredible Science Stories. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some incredible stories from the world of science.",
+    "redirectionUrl": "https://newsforkids.net/articles/2026/12/15/2026-year-in-review-incredible-science-stories/"
+  },
+  {
     "uid": "f2255316-db4f-50b7-a2a1-c9920b038676",
     "updateDate": "2026-12-14T14:31:55.0Z",
     "titleText": "What's gone wrong at Manchester United",
     "mainText": "From BBC Newsround: What's gone wrong at Manchester United. Manchester United are facing a relegation battle. With fans protesting and pressure mounting on players and owners, how did things get this bad?",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cmn0l7ypynp1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "9c640d00-6717-5738-be6a-62ce60abc1a6",
-    "updateDate": "2026-12-14T14:15:13.0Z",
-    "titleText": "Why is the weather so unusually mild this week",
-    "mainText": "From BBC Newsround: Why is the weather so unusually mild this week. Unusually warm air is heading across the UK this week - bringing much higher temperatures than we'd normally expect at this time of year. Find out more here.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cw9870p61j16o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "8b12fba9-37ba-5102-8222-7a080770ba6d",
-    "updateDate": "2026-12-14T11:04:30.0Z",
-    "titleText": "Watch Newsround - signed and subtitled",
-    "mainText": "From BBC Newsround: Watch Newsround - signed and subtitled. A signed version of Newsround is available to watch every weekday for children who use British Sign Language.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/videos/cgrrgk856k1o?at_medium=RSS&at_campaign=rss"
   }
 ]
