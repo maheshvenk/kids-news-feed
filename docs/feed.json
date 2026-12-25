@@ -14,6 +14,13 @@
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c65yyx7ndg3ro?at_medium=RSS&at_campaign=rss"
   },
   {
+    "uid": "705a072f-2bf2-5dbf-9225-0f023d53ddc4",
+    "updateDate": "2026-12-24T06:30:38.0Z",
+    "titleText": "2026 Year in Review: Amazing Animal Stories",
+    "mainText": "From News for Kids: 2026 Year in Review: Amazing Animal Stories. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some amazing stories from the world of animals.",
+    "redirectionUrl": "https://newsforkids.net/articles/2026/12/24/2026-year-in-review-amazing-animal-stories/"
+  },
+  {
     "uid": "43994556-013b-5179-9eff-d74d4589084d",
     "updateDate": "2026-12-23T08:42:11.0Z",
     "titleText": "Black Caps Stun Australia in Adelaide Thriller",
@@ -26,12 +33,5 @@
     "titleText": "2026 Year in Review: Climate & Environment",
     "mainText": "From News for Kids: 2026 Year in Review: Climate & Environment. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the big stories related to climate and the environment.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/23/2026-year-in-review-climate-environment/"
-  },
-  {
-    "uid": "74367819-3a00-59c4-bd13-fafa72523145",
-    "updateDate": "2026-12-22T06:30:35.0Z",
-    "titleText": "2026 Year in Review: Look What They Built",
-    "mainText": "From News for Kids: 2026 Year in Review: Look What They Built. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the incredible things that humans have been building and creating.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/22/2026-year-in-review-look-what-they-built/"
   }
 ]
