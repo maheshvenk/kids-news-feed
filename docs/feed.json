@@ -1,5 +1,26 @@
 [
   {
+    "uid": "75f12c42-dbd3-5cc4-875f-35d60a4eedab",
+    "updateDate": "2026-12-28T12:38:23.0Z",
+    "titleText": "13-year-old wins big at darts competition",
+    "mainText": "From BBC Newsround: 13-year-old wins big at darts competition. Imagine winning a competition and then being told you're too young. That's what happened to 13-year-old Kian.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cm5yydrq1d1zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "4e7a2170-39d4-5aaf-beab-484b3151173f",
+    "updateDate": "2026-12-28T12:10:23.0Z",
+    "titleText": "Could there be snow this week",
+    "mainText": "From BBC Newsround: Could there be snow this week. Could there be snow this week near you?",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cq200gy374dpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "0bba3816-90ef-5672-981a-84c2d895ae77",
+    "updateDate": "2026-12-28T10:26:42.0Z",
+    "titleText": "US launches attack on Cuba",
+    "mainText": "From BBC Newsround: US launches attack on Cuba. The United States has carried out a military strike on Cuba, a country in the Caribbean.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c8vgg9z00dy2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "bd507d2f-d7a0-5524-89a1-844c02aa2ae3",
     "updateDate": "2026-12-27T13:47:45.0Z",
     "titleText": "England could face more hosepipe bans next year unless more rain falls soon",
@@ -12,26 +33,5 @@
     "titleText": "Christmas TV catch-up: What happened on Strictly, The Masked Singer, Harry Potter and more",
     "mainText": "From BBC Newsround: Christmas TV catch-up: What happened on Strictly, The Masked Singer, Harry Potter and more. Christmas Day and the festive season brought some big moments to our TV screens this year. Keep reading to find out what happened on some of this year's biggest Christmas TV programmes.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cmp33j1l431jo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "5cecff78-36fc-5896-8140-95c8d767e4a7",
-    "updateDate": "2026-12-27T09:50:55.0Z",
-    "titleText": "Wham! take festive chart top spot with Last Christmas",
-    "mainText": "From BBC Newsround: Wham! take festive chart top spot with Last Christmas. Last Christmas by Wham! took the 2026 Christmas number one spot, as well as being named the UK's most streamed Christmas song of all time.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c639910jxyj1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "c0af796d-878d-56ae-b4a7-9588052956c3",
-    "updateDate": "2026-12-27T08:22:12.0Z",
-    "titleText": "Who's your favourite Harry Potter character",
-    "mainText": "From BBC Newsround: Who's your favourite Harry Potter character. HBO's new Harry Potter series hits our screens on Christmas Day - we want to know which wizards you'll be backing on their return to Hogwarts.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cqzjrrp7grmvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "dcfe6f49-ba44-5df6-9ed2-729ff746e87a",
-    "updateDate": "2026-12-24T13:04:10.0Z",
-    "titleText": "Amazing pictures of the supermoon from around the world",
-    "mainText": "From BBC Newsround: Amazing pictures of the supermoon from around the world. December's Cold Moon was the third and final supermoon of 2026, putting on a spectacular display in night skies across the UK and beyond.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cqgmmv2mj20no?at_medium=RSS&at_campaign=rss"
   }
 ]
