@@ -1,5 +1,19 @@
 [
   {
+    "uid": "e8be7575-7aa5-5449-bc6d-b49f84782285",
+    "updateDate": "2026-12-29T13:45:13.0Z",
+    "titleText": "The very rare books that have sold for a LOT of money",
+    "mainText": "From BBC Newsround: The very rare books that have sold for a LOT of money. A rare donated edition of The Hobbit has been sold at auction for £5,200 - but that's not the only rare book that's gone on to fetch many thousands of pounds.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/crjeevlezpw2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "uid": "02f3bd51-e96d-5a00-81cf-b21d49e35a11",
+    "updateDate": "2026-12-29T13:21:59.0Z",
+    "titleText": "Got a squishy for Christmas? Here's how to check it's safe",
+    "mainText": "From BBC Newsround: Got a squishy for Christmas? Here's how to check it's safe. The UK Border Force, who check and control people and goods entering the country, say that over 25,000 fake squishy toys have been seized this year.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/ck7998e37jleo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "75f12c42-dbd3-5cc4-875f-35d60a4eedab",
     "updateDate": "2026-12-28T12:38:23.0Z",
     "titleText": "13-year-old wins big at darts competition",
@@ -19,19 +33,5 @@
     "titleText": "US launches attack on Cuba",
     "mainText": "From BBC Newsround: US launches attack on Cuba. The United States has carried out a military strike on Cuba, a country in the Caribbean.",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c8vgg9z00dy2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "bd507d2f-d7a0-5524-89a1-844c02aa2ae3",
-    "updateDate": "2026-12-27T13:47:45.0Z",
-    "titleText": "England could face more hosepipe bans next year unless more rain falls soon",
-    "mainText": "From BBC Newsround: England could face more hosepipe bans next year unless more rain falls soon. The Environment Agency has warned that much wetter weather will be needed over winter and spring to avoid further water restrictions in 2027.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/ckx224004ry4o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "0405fd63-1333-5443-b953-e40448f33186",
-    "updateDate": "2026-12-27T11:44:27.0Z",
-    "titleText": "Christmas TV catch-up: What happened on Strictly, The Masked Singer, Harry Potter and more",
-    "mainText": "From BBC Newsround: Christmas TV catch-up: What happened on Strictly, The Masked Singer, Harry Potter and more. Christmas Day and the festive season brought some big moments to our TV screens this year. Keep reading to find out what happened on some of this year's biggest Christmas TV programmes.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cmp33j1l431jo?at_medium=RSS&at_campaign=rss"
   }
 ]
