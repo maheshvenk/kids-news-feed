@@ -14,6 +14,13 @@
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/ck7998e37jleo?at_medium=RSS&at_campaign=rss"
   },
   {
+    "uid": "a0c42856-d9f6-5ed6-aa04-d35e04c9da36",
+    "updateDate": "2026-12-29T06:30:06.0Z",
+    "titleText": "2026 Year in Review: Space & Technology",
+    "mainText": "From News for Kids: 2026 Year in Review: Space & Technology. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the year’s big stories of space and technology.",
+    "redirectionUrl": "https://newsforkids.net/articles/2026/12/29/2026-year-in-review-space-technology/"
+  },
+  {
     "uid": "75f12c42-dbd3-5cc4-875f-35d60a4eedab",
     "updateDate": "2026-12-28T12:38:23.0Z",
     "titleText": "13-year-old wins big at darts competition",
@@ -26,12 +33,5 @@
     "titleText": "Could there be snow this week",
     "mainText": "From BBC Newsround: Could there be snow this week. Could there be snow this week near you?",
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cq200gy374dpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "uid": "0bba3816-90ef-5672-981a-84c2d895ae77",
-    "updateDate": "2026-12-28T10:26:42.0Z",
-    "titleText": "US launches attack on Cuba",
-    "mainText": "From BBC Newsround: US launches attack on Cuba. The United States has carried out a military strike on Cuba, a country in the Caribbean.",
-    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c8vgg9z00dy2o?at_medium=RSS&at_campaign=rss"
   }
 ]
