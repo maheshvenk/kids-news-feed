@@ -14,6 +14,13 @@
     "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/c6lyywe327j9o?at_medium=RSS&at_campaign=rss"
   },
   {
+    "uid": "de660795-5771-5b81-a4cb-7b14075128bd",
+    "updateDate": "2026-12-31T10:30:40.0Z",
+    "titleText": "Who got a New Year Honour and how do they work",
+    "mainText": "From BBC Newsround: Who got a New Year Honour and how do they work. The creator of Wallace and Gromit Nick Park and author Frank Cottrell-Boyce are just some of those who have made the list for 2027, which honours people who've made important contributions to society. Find out more here.",
+    "redirectionUrl": "https://www.bbc.co.uk/newsround/articles/cw1llmq5g31yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "uid": "9ee714ea-a449-5a36-b5b8-c1ab30ae7083",
     "updateDate": "2026-12-31T06:30:30.0Z",
     "titleText": "2026 Year in Review: Young People Did It",
@@ -26,12 +33,5 @@
     "titleText": "2026 Year in Review: Unusual News Stories",
     "mainText": "From News for Kids: 2026 Year in Review: Unusual News Stories. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the most unusual news stories from 2026.",
     "redirectionUrl": "https://newsforkids.net/articles/2026/12/30/2026-year-in-review-unusual-news-stories/"
-  },
-  {
-    "uid": "a0c42856-d9f6-5ed6-aa04-d35e04c9da36",
-    "updateDate": "2026-12-29T06:30:06.0Z",
-    "titleText": "2026 Year in Review: Space & Technology",
-    "mainText": "From News for Kids: 2026 Year in Review: Space & Technology. To recap 2026, NewsForKids.net is taking a look back at some of the most interesting stories we’ve covered this year. Today we’re looking at some of the year’s big stories of space and technology.",
-    "redirectionUrl": "https://newsforkids.net/articles/2026/12/29/2026-year-in-review-space-technology/"
   }
 ]
